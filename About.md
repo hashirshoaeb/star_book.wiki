@@ -1,4 +1,4 @@
-# Welcome to the star_book wiki!
+Welcome to the star_book wiki!
 
 ## StarBook App Layout:
 
